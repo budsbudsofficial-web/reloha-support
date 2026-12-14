@@ -43,6 +43,11 @@
       "id": "enjoy",
       "title": "比較機能やReplayは、観察を楽しむ補助に",
       "body": "<p>写真を左右に並べるだけでも比較はできます。植物ごとに写真を選び直せるアプリなら、記録が増えた後も見返しやすくなります。RELOHAには写真比較やReplayがありますが、画像から寸法や病気を正確に測定・判定する機能として紹介しているわけではありません。</p><p>比較したい日付の写真が手元にあるか、同じ株であるか、見たい部分が写っているかがまず大切です。撮影を始める段階は<a href=\"../plant-growth-record/\">成長写真の残し方</a>、作業のメモは<a href=\"../houseplant-journal/\">お世話日記</a>で整理しています。</p>"
+    },
+    {
+      "id": "december-check",
+      "title": "年末の成長記録は、迎えた頃と今の写真2枚から",
+      "body": "<figure class=\"inline-figure\"><img src=\"../../assets/guide/plant-photo-compare-dec-0.webp\" alt=\"成長記録を写真で振り返るサボテン\" width=\"960\" height=\"474\" loading=\"lazy\"><figcaption>成長記録を写真で振り返るサボテン（AI生成のイメージ）</figcaption></figure><p>古い一枚と今の一枚を選び、鉢の縁が同じ高さになるように撮ります。大きさだけでなく、葉の枚数、新芽、株元の輪郭も一つずつ確認。植え替えていれば、鉢の大きさに頼らず株自体を見比べます。日付と気づきを一言残せば、次の比較にも使えます。</p><figure class=\"inline-figure\"><img src=\"../../assets/guide/plant-photo-compare-dec-1.webp\" alt=\"鉢と同じ高さからサボテンを撮る様子\" width=\"960\" height=\"474\" loading=\"lazy\"><figcaption>鉢と同じ高さからサボテンを撮る様子（AI生成のイメージ）</figcaption></figure><figure class=\"inline-figure\"><img src=\"../../assets/guide/plant-photo-compare-dec-2.webp\" alt=\"同じサボテンの成長を並べた写真\" width=\"960\" height=\"474\" loading=\"lazy\"><figcaption>同じサボテンの成長を並べた写真（AI生成のイメージ）</figcaption></figure>"
     }
   ],
   "faq": [
@@ -89,11 +94,15 @@
     [
       "plant-record-app",
       "写真を見返しやすいアプリを選ぶ"
+    ],
+    [
+      "schlumbergera-winter-care",
+      "シャコバサボテンのつぼみを観察する"
     ]
   ],
   "source_intro": "撮影・記録の実践例と比較表はRELOHA編集部の提案です。参考資料は園芸記録や端末操作の確認に使用しています。自社アプリを紹介する記事であり、第三者による比較評価・検証結果ではありません。",
   "source_note": "アプリの機能・対応端末・料金は変更される場合があります。利用前に公式配信ページとアプリ内の表示をご確認ください。",
   "image_caption": "AI生成によるイメージ。実際の症例・操作画面・成長比較写真ではありません。",
   "sources_checked": "2026-10-23",
-  "date_modified": "2026-11-07"
+  "date_modified": "2026-12-15"
 }

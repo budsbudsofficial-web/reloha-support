@@ -31,6 +31,11 @@
       "id": "record",
       "title": "④ 写真と「夜の置き場所」を残す",
       "body": "<p>記録例は「11/7 夜、窓から室内側の台へ。朝の鉢のそばは○℃。土はまだ湿っている」。水を与えなかった日も、置き場所と状態を残せば後から比べられます。</p><p>暗さが気になるときは<a href=\"../low-light/\">日当たりが悪い部屋の置き場所</a>も参考に。葉が黄色いだけで寒さと決めず、土や虫も確認しましょう。</p>"
+    },
+    {
+      "id": "december-check",
+      "title": "カーテンを閉める家で、鉢の冬の定位置を決める",
+      "body": "<figure class=\"inline-figure\"><img src=\"../../assets/guide/winter-houseplant-location-dec-0.webp\" alt=\"冬の窓辺に置いたゴムの木\" width=\"960\" height=\"474\" loading=\"lazy\"><figcaption>冬の窓辺に置いたゴムの木（AI生成のイメージ）</figcaption></figure><p>夜、カーテンを閉めて鉢がガラス側に残るか確認します。鉢が残る場合は、部屋側の台を候補に。日中の明るさを確保できるか翌日も見比べます。帰省前は<a href=\"../houseplant-care-while-away/\">留守中の光と水やりの確認</a>も参考にしてください。</p><figure class=\"inline-figure\"><img src=\"../../assets/guide/winter-houseplant-location-dec-1.webp\" alt=\"夜に冷えやすい窓辺のゴムの木\" width=\"960\" height=\"474\" loading=\"lazy\"><figcaption>夜に冷えやすい窓辺のゴムの木（AI生成のイメージ）</figcaption></figure><figure class=\"inline-figure\"><img src=\"../../assets/guide/winter-houseplant-location-dec-2.webp\" alt=\"窓から離した室内の台とゴムの木\" width=\"960\" height=\"474\" loading=\"lazy\"><figcaption>窓から離した室内の台とゴムの木（AI生成のイメージ）</figcaption></figure>"
     }
   ],
   "faq": [
@@ -81,11 +86,15 @@
     [
       "yellow-leaves",
       "葉が黄色いときの確認順"
+    ],
+    [
+      "houseplant-care-while-away",
+      "留守中の水やり・置き場所を確認する"
     ]
   ],
   "cta_title": "今日の状態を、一枚残そう。",
   "cta": "RELOHAに写真とお世話を残し、置き場所を変える前後の姿を見比べましょう。",
-  "date_modified": "2026-11-16",
+  "date_modified": "2026-12-15",
   "date_published": "2026-11-07",
   "sources_checked": "2026-11-16",
   "image": "winter-houseplant-location",

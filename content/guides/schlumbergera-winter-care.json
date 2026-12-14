@@ -1,0 +1,75 @@
+{
+  "slug": "schlumbergera-winter-care",
+  "category": "冬の花",
+  "title": "シャコバサボテンの冬の育て方｜つぼみ付きの鉢の置き場所と水やり",
+  "heading": "シャコバサボテンの冬の育て方｜つぼみ付きの鉢の置き場所と水やり",
+  "description": "つぼみ付きのシャコバサボテンを冬に迎えたら。室内での置き場所、暖房の風、開花期の水やりとつぼみの観察を解説。",
+  "lead": "平たい茎の先に花をつけるシャコバサボテン。花つきの鉢を迎えたら、今のつぼみが開くまでの環境から整えます。",
+  "answer": "明るい散光が入る場所で管理し、強い温風と急な環境変化を避けます。土の乾き具合を見て水を与え、受け皿に余分な水を残さないようにします。",
+  "quick": [
+    "茎の先のつぼみと株の傷みを確認",
+    "室内の明るい場所で風をよける",
+    "土と排水を見て水を与える"
+  ],
+  "sections": [
+    {
+      "id": "buds",
+      "title": "鉢を迎えた日は、平たい茎の先を観察",
+      "body": "<p>平たい緑の節は茎です。その先につぼみが見えます。花色だけでなく残っているつぼみや、株全体の傷みも見ておきましょう。</p><figure class=\"inline-figure\"><img src=\"../../assets/guide/schlumbergera-winter-care-dec-1.webp\" alt=\"平たい茎の先のピンクのつぼみ\" width=\"960\" height=\"474\" loading=\"lazy\"><figcaption>平たい茎の先のピンクのつぼみ（AI生成のイメージ）</figcaption></figure>"
+    },
+    {
+      "id": "care",
+      "title": "開花期は、光・風・土の3つを合わせて見る",
+      "body": "<div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">確認すること</th><th scope=\"col\">判断の目安</th></tr></thead><tbody><tr><th scope=\"row\">光</th><td>明るい散光が入る場所</td></tr><tr><th scope=\"row\">風</th><td>暖房の直風と冷たいすき間風を避ける</td></tr><tr><th scope=\"row\">土</th><td>重く湿ったままにせず、鉢の案内と土を見て水やり</td></tr></tbody></table></div><p>森林に由来する仲間で、乾燥地のサボテンと同じ頻度にそろえる必要はありません。つぼみが落ちたら、置き場所の急な変更や鉢土の状態を見直します。</p><figure class=\"inline-figure\"><img src=\"../../assets/guide/schlumbergera-winter-care-dec-2.webp\" alt=\"シャコバサボテンと水差しと受け皿\" width=\"960\" height=\"474\" loading=\"lazy\"><figcaption>シャコバサボテンと水差しと受け皿（AI生成のイメージ）</figcaption></figure>"
+    }
+  ],
+  "faq": [
+    [
+      "つぼみがある鉢を暖房のそばに置ける？",
+      "直接風が当たらず、温度が急に変わりにくい明るい場所を選びます。"
+    ],
+    [
+      "水は何日ごと？",
+      "置き場所や用土で変わるため、土の状態と品種の案内で判断します。"
+    ],
+    [
+      "つぼみが落ちたのは寒さのせい？",
+      "急な環境変化も関わる場合があります。移動前後の光、風、温度と土を確認します。"
+    ]
+  ],
+  "sources": [
+    {
+      "name": "University of Minnesota Extension｜Holiday cacti",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/holiday-cacti",
+      "scope": "散光と排水"
+    },
+    {
+      "name": "京都市都市緑化協会｜シャコバサボテンのつぼみ",
+      "url": "https://www.kyoto-ga.jp/greenery/soudan/field/field011/qa_000339.html",
+      "scope": "急な移動とつぼみの落下"
+    }
+  ],
+  "related": [
+    [
+      "winter-houseplant-location",
+      "冬の観葉植物の置き場所"
+    ],
+    [
+      "plant-photo-compare",
+      "同じ鉢を同じ角度で撮る"
+    ]
+  ],
+  "cta_title": "今日の様子を、一枚残そう。",
+  "cta": "RELOHAで、鉢ごとの写真と日々の変化を記録できます。",
+  "date_modified": "2026-12-15",
+  "date_published": "2026-12-15",
+  "sources_checked": "2026-12-15",
+  "image": "schlumbergera-winter-care-dec-0",
+  "image_alt": "ピンクの花が咲いたシャコバサボテン",
+  "image_caption": "AI生成によるイメージです。",
+  "source_intro": "資料をもとに、家庭で確認しやすい順に整理しました。",
+  "image_size": [
+    960,
+    474
+  ]
+}

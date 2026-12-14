@@ -1,0 +1,75 @@
+{
+  "slug": "baby-leaf-indoors-winter",
+  "category": "窓辺菜園",
+  "title": "ベビーリーフを室内で育てるには？冬の窓辺と鉢の選び方",
+  "heading": "ベビーリーフを室内で育てるには？冬の窓辺と鉢の選び方",
+  "description": "冬に室内でベビーリーフを育てるときの、種の選び方、鉢、光、収穫の目安を初心者向けに紹介。",
+  "lead": "年末年始に小さく始めるなら、窓辺に置ける食用の葉物を一鉢から。",
+  "answer": "種袋で室内のまき時や温度を確認し、底穴のある鉢を日中に明るい窓辺へ。冬は発芽や収穫までの期間に余裕を持ちます。",
+  "quick": [
+    "種袋のまき時・発芽条件を見る",
+    "底穴のある鉢と食用葉物向けの土を選ぶ",
+    "夜の窓際の冷えと、日中の光を確認する"
+  ],
+  "sections": [
+    {
+      "id": "start",
+      "title": "鉢を一つ、育てる場所も一つ決める",
+      "body": "<p>レタスなど食用の種を選び、種袋に沿ってまきます。食卓が暗ければ、育てる場所は窓辺にし、収穫した葉を食卓へ運びます。</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">確認すること</th><th scope=\"col\">判断の目安</th></tr></thead><tbody><tr><th scope=\"row\">鉢と受け皿</th><td>鉢は底穴付き。受け皿に水を残さない</td></tr><tr><th scope=\"row\">窓辺</th><td>日中の光を確保し、夜に強く冷える場所から離す</td></tr><tr><th scope=\"row\">種まき</th><td>品種のまき時と発芽条件を優先する</td></tr></tbody></table></div><figure class=\"inline-figure\"><img src=\"../../assets/guide/baby-leaf-indoors-winter-dec-1.webp\" alt=\"日中に明るい窓辺のベビーリーフ\" width=\"960\" height=\"474\" loading=\"lazy\"><figcaption>日中に明るい窓辺のベビーリーフ（AI生成のイメージ）</figcaption></figure>"
+    },
+    {
+      "id": "harvest",
+      "title": "収穫の目安は、品種の案内と葉の育ち具合",
+      "body": "<p>外葉から摘めるタイプなら、十分に育った葉を少しずつ。室温と光で育つ速さが変わるので、発芽日と初収穫を記録すると次の種まきに役立ちます。</p><figure class=\"inline-figure\"><img src=\"../../assets/guide/baby-leaf-indoors-winter-dec-2.webp\" alt=\"育った外葉を収穫する様子\" width=\"960\" height=\"474\" loading=\"lazy\"><figcaption>育った外葉を収穫する様子（AI生成のイメージ）</figcaption></figure>"
+    }
+  ],
+  "faq": [
+    [
+      "冬にまいても育つ？",
+      "室内の温度・光と、種袋のまき時を確認します。"
+    ],
+    [
+      "食卓の上に置いて育てられる？",
+      "日中に明るさを確保できる場所が向きます。"
+    ],
+    [
+      "どの葉から摘む？",
+      "外葉から摘める品種なら、十分に育った外側の葉から。種袋の収穫方法を優先します。"
+    ]
+  ],
+  "sources": [
+    {
+      "name": "RHS｜2026年の園芸トレンド予測",
+      "url": "https://www.rhs.org.uk/press/releases/2026-to-see-rise-of-tabletop-veg-and-%E2%80%98in-and-out%E2%80%99",
+      "scope": "卓上野菜のトレンド"
+    },
+    {
+      "name": "RHS｜Vegetables in containers",
+      "url": "https://www.rhs.org.uk/vegetables/containers",
+      "scope": "鉢栽培とサラダ用の葉物"
+    }
+  ],
+  "related": [
+    [
+      "winter-houseplant-location",
+      "夜の窓辺の冷えを確認する"
+    ],
+    [
+      "plant-photo-compare",
+      "同じ鉢の成長を写真で見比べる"
+    ]
+  ],
+  "cta_title": "今日の様子を、一枚残そう。",
+  "cta": "RELOHAで、鉢ごとの写真と日々の変化を記録できます。",
+  "date_modified": "2026-12-15",
+  "date_published": "2026-12-15",
+  "sources_checked": "2026-12-15",
+  "image": "baby-leaf-indoors-winter-dec-0",
+  "image_alt": "食卓に置いたベビーリーフの鉢",
+  "image_caption": "AI生成によるイメージです。",
+  "source_intro": "資料をもとに、家庭で確認しやすい順に整理しました。",
+  "image_size": [
+    960,
+    474
+  ]
+}

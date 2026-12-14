@@ -14,6 +14,7 @@ for path in sorted((ROOT/'content/guides').glob('*.json')):
     image=BASE+'assets/guide/'+image_name+'.webp'
     source_intro=a.get('source_intro','園芸団体・大学・メーカーの公開情報を確認し、家庭での観察と判断の順序をRELOHA編集部が整理しました。植物ごとの管理条件は、購入時のラベルや生産者の案内を優先してください。')
     source_note=a.get('source_note','参考情報にある海外の薬剤・資材の使用条件を、そのまま日本向けに推奨していません。')
+    image_width, image_height = a.get('image_size', [1200, 800])
     image_caption=a.get('image_caption','AI生成によるイメージ。症状や虫を同定する写真ではありません。')
     article={'@context':'https://schema.org','@type':'Article','headline':a['title'],'description':a['description'],'inLanguage':'ja','mainEntityOfPage':url,'image':image,'dateModified':modified,'author':{'@type':'Organization','name':'RELOHA編集部'},'publisher':{'@type':'Organization','name':'RELOHA','url':BASE}}
     article['author']['url']=BASE+'guide/#editorial'
@@ -41,7 +42,7 @@ for path in sorted((ROOT/'content/guides').glob('*.json')):
 <script defer src="/reloha-support/assets/analytics.js"></script></head>
 <body><a class="skip" href="#answer">本文へ移動</a><header><a class="logo" href="../../">RELOHA</a><a class="nav" href="../">植物ガイド一覧 <span aria-hidden="true">↗</span></a></header>
 <main><nav class="breadcrumbs" aria-label="パンくず"><a href="../../">RELOHA</a><span>/</span><a href="../">植物ガイド</a><span>/</span><span>{esc(a['category'])}</span></nav>
-<div class="hero"><div><p class="eyebrow">RELOHA JOURNAL / {esc(a['category'])}</p><h1>{esc(a['title'])}</h1><p class="lead">{lead}</p><p class="byline"><a href="../#editorial">RELOHA編集部</a> · <time datetime="{modified}">{display_date} 更新</time></p></div><figure><img src="../../assets/guide/{image_name}.webp" alt="{esc(a['image_alt'])}" width="1200" height="800" fetchpriority="high"><figcaption>{esc(image_caption)}</figcaption></figure></div>
+<div class="hero"><div><p class="eyebrow">RELOHA JOURNAL / {esc(a['category'])}</p><h1>{esc(a['title'])}</h1><p class="lead">{lead}</p><p class="byline"><a href="../#editorial">RELOHA編集部</a> · <time datetime="{modified}">{display_date} 更新</time></p></div><figure><img src="../../assets/guide/{image_name}.webp" alt="{esc(a['image_alt'])}" width="{image_width}" height="{image_height}" fetchpriority="high"><figcaption>{esc(image_caption)}</figcaption></figure></div>
 <article class="content"><aside class="answer" id="answer"><p class="eyebrow">まず、結論</p><p>{a['answer']}</p></aside>
 <section class="quick"><h2>今日やることは、この3つ</h2><ol>{''.join('<li>'+s+'</li>' for s in a['quick'])}</ol></section>
 <p class="small">水やりや写真を記録して変化を振り返りたい方へ。<a href="#reloha">RELOHAでできることを見る ↓</a></p>
@@ -65,8 +66,9 @@ items=''
 for i,slug in enumerate(order):
     a=articles[slug]
     src='../assets/guide/'+a.get('image',slug)+'.webp'
+    image_width, image_height = a.get('image_size', [1200, 800])
     badge='NEW / 新着' if i<3 else a['category']
-    items+=f'''<a class="item{' featured' if i<3 else ''}" href="{esc(slug)}/"><div class="card-image"><img src="{src}" alt="{esc(a['image_alt'])}" width="1200" height="800" loading="{'eager' if i<2 else 'lazy'}"><span class="card-badge">{esc(badge)}</span></div><div class="card-copy"><p class="card-category">{esc(a['category'])}</p><h2>{esc(a['title'])}</h2><p class="card-description">{esc(a['description'])}</p><span class="card-link">記事を読む <span aria-hidden="true">↗</span></span></div></a>'''
+    items+=f'''<a class="item{' featured' if i<3 else ''}" href="{esc(slug)}/"><div class="card-image"><img src="{src}" alt="{esc(a['image_alt'])}" width="{image_width}" height="{image_height}" loading="{'eager' if i<2 else 'lazy'}"><span class="card-badge">{esc(badge)}</span></div><div class="card-copy"><p class="card-category">{esc(a['category'])}</p><h2>{esc(a['title'])}</h2><p class="card-description">{esc(a['description'])}</p><span class="card-link">記事を読む <span aria-hidden="true">↗</span></span></div></a>'''
 schema={'@context':'https://schema.org','@type':'ItemList','numberOfItems':len(order),'itemListElement':[{'@type':'ListItem','position':i,'url':BASE+'guide/'+slug+'/','name':articles[slug]['title']} for i,slug in enumerate(order,1)]}
 index=(ROOT/'content/guide-index.template').read_text().replace('{{GUIDE_ITEMS}}',items).replace('{{GUIDE_SCHEMA}}','<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False)+'</script>')
 (ROOT/'guide/index.html').write_text(index)

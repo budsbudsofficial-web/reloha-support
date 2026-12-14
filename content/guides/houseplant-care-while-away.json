@@ -1,0 +1,84 @@
+{
+  "slug": "houseplant-care-while-away",
+  "category": "水やり",
+  "title": "旅行・帰省中の観葉植物の水やりは？数日の留守前に確認すること",
+  "heading": "旅行・帰省中の観葉植物の水やりは？数日の留守前に確認すること",
+  "description": "冬の旅行や帰省前に、観葉植物へ水をあげるか迷ったときの確認手順。土の湿り気・室内の置き場所・お世話メモを整理します。",
+  "lead": "荷造りの最後に鉢が気になるときは、出発日と、いまの鉢の状態を確認しましょう。",
+  "answer": "土の乾きがその植物の水やりの目安に達していればいつもどおりに。湿り気が残る鉢は、留守にするという理由だけで水を足す必要はありません。",
+  "quick": [
+    "土の中の湿り気を見る",
+    "留守中の光と冷気を確かめる",
+    "頼む鉢だけ、写真付きのメモを渡す"
+  ],
+  "sections": [
+    {
+      "id": "before",
+      "title": "出発前に見るのは、日数より土の状態",
+      "body": "<p>冬は光や室温が変わり、鉢によって乾くまでの日数が違います。小鉢と大鉢も一緒に判断しないようにしましょう。</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">確認すること</th><th scope=\"col\">判断の目安</th></tr></thead><tbody><tr><th scope=\"row\">土がまだ湿っている</th><td>その鉢の通常の水やり基準に達するまで待つ</td></tr><tr><th scope=\"row\">水やり時期が来ている</th><td>いつもどおり与え、受け皿の余分な水を捨てる</td></tr><tr><th scope=\"row\">長めの留守・乾くのが早い鉢</th><td>在宅中に給水方法を試すか、お世話を頼む</td></tr></tbody></table></div><figure class=\"inline-figure\"><img src=\"../../assets/guide/houseplant-care-while-away-dec-1.webp\" alt=\"鉢土の湿り気を指で確かめる様子\" width=\"960\" height=\"474\" loading=\"lazy\"><figcaption>鉢土の湿り気を指で確かめる様子（AI生成のイメージ）</figcaption></figure>"
+    },
+    {
+      "id": "place",
+      "title": "暖房を切ったあとも、明るさと冷えを確認",
+      "body": "<p>カーテンを閉じた状態や、暖房が止まる夜を想像します。鉢は冷たいガラスやすき間風から離し、種類に合う光が入る場所へ。給水器を使うなら出発当日に初めて使わず、在宅中に乾き方を試します。</p><figure class=\"inline-figure\"><img src=\"../../assets/guide/houseplant-care-while-away-dec-2.webp\" alt=\"留守前にお世話メモを添えた鉢\" width=\"960\" height=\"474\" loading=\"lazy\"><figcaption>留守前にお世話メモを添えた鉢（AI生成のイメージ）</figcaption></figure>"
+    },
+    {
+      "id": "memo",
+      "title": "留守を頼む人には、鉢ごとの写真と判断基準を",
+      "body": "<p>「玄関の小鉢は中が湿っていたら待つ」のように、写真と一緒に渡すと伝わります。帰宅日は日数だけで水を足さず、鉢を確認してから通常のお世話に戻します。</p>"
+    }
+  ],
+  "faq": [
+    [
+      "出発前に全鉢へ水をあげる？",
+      "鉢それぞれの土の湿り気と、その植物の通常の基準で判断します。"
+    ],
+    [
+      "給水器をいきなり使っていい？",
+      "在宅中に同じ鉢で試し、過湿や水切れがないか確かめましょう。"
+    ],
+    [
+      "帰宅したらすぐ水をあげる？",
+      "到着した日ではなく、土などの状態を基準にします。"
+    ]
+  ],
+  "sources": [
+    {
+      "name": "University of Vermont Extension｜冬の観葉植物の管理",
+      "url": "https://www.uvm.edu/extension/news/houseplant-care-during-winter-months",
+      "scope": "光、室温と冬の水やり"
+    },
+    {
+      "name": "University of Illinois Extension｜Houseplant care",
+      "url": "https://extension.illinois.edu/houseplants/care",
+      "scope": "室内の光と水分の基本"
+    }
+  ],
+  "related": [
+    [
+      "winter-houseplant-location",
+      "冬の窓際と置き場所"
+    ],
+    [
+      "watering-when",
+      "土が乾いたか確認する"
+    ],
+    [
+      "winter-watering",
+      "冬の水やりの目安"
+    ]
+  ],
+  "cta_title": "今日の様子を、一枚残そう。",
+  "cta": "RELOHAで、鉢ごとの写真と日々の変化を記録できます。",
+  "date_modified": "2026-12-15",
+  "date_published": "2026-12-15",
+  "sources_checked": "2026-12-15",
+  "image": "houseplant-care-while-away-dec-0",
+  "image_alt": "帰省用のスーツケースと観葉植物",
+  "image_caption": "AI生成によるイメージです。",
+  "source_intro": "資料をもとに、家庭で確認しやすい順に整理しました。",
+  "image_size": [
+    960,
+    474
+  ]
+}
